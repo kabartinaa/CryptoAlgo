@@ -1,0 +1,1169 @@
+[
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.8712566494941711
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.47516754269599915
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.6732120960950851
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.25270816683769226
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.6221314072608948
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.4374197870492935
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.21887314319610596
+    },
+    "stage1_xgb": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.571235716342926
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.395054429769516
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.7186374068260193
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.986682653427124
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.8526600301265717
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": true
+    },
+    "final_decision": {
+      "label": "proprietary_crypto",
+      "reason": "ocsvm_outlier"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.27581971883773804
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.18737490475177765
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.23159731179475784
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.3271365761756897
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.17480623722076416
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.25097140669822693
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.2998329699039459
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.8211202621459961
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.560476616024971
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.7962870001792908
+    },
+    "stage1_xgb": {
+      "label": "ECC",
+      "idx": 5,
+      "confidence": 0.2205810844898224
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.5084340423345566
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "PROPRIETARY",
+      "idx": 7,
+      "confidence": 0.15661409497261047
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.4167397916316986
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.28667694330215454
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.1793130785226822
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.987801730632782
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.5835574045777321
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": false
+    },
+    "stage3_role": {
+      "role": "PROPRIETARY",
+      "confidence": 0.09493965655565262
+    },
+    "stage4_protocol": {
+      "protocol": null,
+      "confidence": 0.0,
+      "roles": [
+        "PROPRIETARY"
+      ]
+    },
+    "final_decision": {
+      "label": "AES",
+      "role": "PROPRIETARY",
+      "role_confidence": 0.09493965655565262,
+      "protocol": null,
+      "protocol_confidence": 0.0
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.5340541005134583
+    },
+    "stage1_xgb": {
+      "label": "3DES",
+      "idx": 0,
+      "confidence": 0.25578585267066956
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.3949199765920639
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "RSA",
+      "idx": 8,
+      "confidence": 0.15364865958690643
+    },
+    "stage1_xgb": {
+      "label": "ECC",
+      "idx": 5,
+      "confidence": 0.37284013628959656
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.2632443979382515
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.15750479698181152
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.27590271830558777
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.21670375764369965
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.9267143607139587
+    },
+    "stage1_xgb": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.5062358975410461
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.7164751291275024
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": false
+    },
+    "stage3_role": {
+      "role": "PROPRIETARY",
+      "confidence": 0.09493965655565262
+    },
+    "stage4_protocol": {
+      "protocol": null,
+      "confidence": 0.0,
+      "roles": [
+        "PROPRIETARY"
+      ]
+    },
+    "final_decision": {
+      "label": "AES",
+      "role": "PROPRIETARY",
+      "role_confidence": 0.09493965655565262,
+      "protocol": null,
+      "protocol_confidence": 0.0
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.6605114340782166
+    },
+    "stage1_xgb": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.48446935415267944
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.572490394115448
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.517940104007721
+    },
+    "stage1_xgb": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.44601309299468994
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.48197659850120544
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.2920251488685608
+    },
+    "stage1_xgb": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.36825865507125854
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.33014190196990967
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "PROPRIETARY",
+      "idx": 7,
+      "confidence": 0.4314750134944916
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.18275326490402222
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.3071141391992569
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.5501015186309814
+    },
+    "stage1_xgb": {
+      "label": "3DES",
+      "idx": 0,
+      "confidence": 0.31616291403770447
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.43313221633434296
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.9386708736419678
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.9919450879096985
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.9653079807758331
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": false
+    },
+    "stage3_role": {
+      "role": "PROPRIETARY",
+      "confidence": 0.09493965655565262
+    },
+    "stage4_protocol": {
+      "protocol": null,
+      "confidence": 0.0,
+      "roles": [
+        "PROPRIETARY"
+      ]
+    },
+    "final_decision": {
+      "label": "AES",
+      "role": "PROPRIETARY",
+      "role_confidence": 0.09493965655565262,
+      "protocol": null,
+      "protocol_confidence": 0.0
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.20999230444431305
+    },
+    "stage1_xgb": {
+      "label": "RSA",
+      "idx": 8,
+      "confidence": 0.4409315884113312
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.3254619464278221
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.23448093235492706
+    },
+    "stage1_xgb": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.5968738794326782
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.41567740589380264
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.5997220277786255
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.36413824558258057
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.481930136680603
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.4311425983905792
+    },
+    "stage1_xgb": {
+      "label": "ECC",
+      "idx": 5,
+      "confidence": 0.20460820198059082
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.317875400185585
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.34388506412506104
+    },
+    "stage1_xgb": {
+      "label": "SHA1",
+      "idx": 9,
+      "confidence": 0.2531697154045105
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.29852738976478577
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.1461823284626007
+    },
+    "stage1_xgb": {
+      "label": "RSA",
+      "idx": 8,
+      "confidence": 0.16626682877540588
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.1562245786190033
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.275001585483551
+    },
+    "stage1_xgb": {
+      "label": "Argon2",
+      "idx": 2,
+      "confidence": 0.1827947497367859
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.22889816761016846
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.9989330172538757
+    },
+    "stage1_xgb": {
+      "label": "SHA1",
+      "idx": 9,
+      "confidence": 0.15207518637180328
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.5755041018128395
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": false
+    },
+    "stage3_role": {
+      "role": "PROPRIETARY",
+      "confidence": 0.09493965655565262
+    },
+    "stage4_protocol": {
+      "protocol": null,
+      "confidence": 0.0,
+      "roles": [
+        "PROPRIETARY"
+      ]
+    },
+    "final_decision": {
+      "label": "AES",
+      "role": "PROPRIETARY",
+      "role_confidence": 0.09493965655565262,
+      "protocol": null,
+      "protocol_confidence": 0.0
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.9182057976722717
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.6628319621086121
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.7905188798904419
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": false
+    },
+    "stage3_role": {
+      "role": "PROPRIETARY",
+      "confidence": 0.09493965655565262
+    },
+    "stage4_protocol": {
+      "protocol": null,
+      "confidence": 0.0,
+      "roles": [
+        "PROPRIETARY"
+      ]
+    },
+    "final_decision": {
+      "label": "AES",
+      "role": "PROPRIETARY",
+      "role_confidence": 0.09493965655565262,
+      "protocol": null,
+      "protocol_confidence": 0.0
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.24810266494750977
+    },
+    "stage1_xgb": {
+      "label": "SHA256",
+      "idx": 10,
+      "confidence": 0.20119452476501465
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.2246485948562622
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.13013766705989838
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.2373950332403183
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.18376635015010834
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.34273284673690796
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.8966057896614075
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.6196693181991577
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.4313981235027313
+    },
+    "stage1_xgb": {
+      "label": "Argon2",
+      "idx": 2,
+      "confidence": 0.42740175127983093
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.42939993739128113
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.5071111917495728
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.46835944056510925
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.487735316157341
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.40443363785743713
+    },
+    "stage1_xgb": {
+      "label": "3DES",
+      "idx": 0,
+      "confidence": 0.1963585615158081
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.3003960996866226
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.4011805057525635
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.9854118227958679
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.6932961642742157
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": true
+    },
+    "final_decision": {
+      "label": "proprietary_crypto",
+      "reason": "ocsvm_outlier"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.36252787709236145
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.988570511341095
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.6755491942167282
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": true
+    },
+    "final_decision": {
+      "label": "proprietary_crypto",
+      "reason": "ocsvm_outlier"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.13120871782302856
+    },
+    "stage1_xgb": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.4637018144130707
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.2974552661180496
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.37585577368736267
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.9865120649337769
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.6811839193105698
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": false
+    },
+    "stage3_role": {
+      "role": "PROPRIETARY",
+      "confidence": 0.09493965655565262
+    },
+    "stage4_protocol": {
+      "protocol": null,
+      "confidence": 0.0,
+      "roles": [
+        "PROPRIETARY"
+      ]
+    },
+    "final_decision": {
+      "label": "AES",
+      "role": "PROPRIETARY",
+      "role_confidence": 0.09493965655565262,
+      "protocol": null,
+      "protocol_confidence": 0.0
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.3101494312286377
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.8821123838424683
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.596130907535553
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "PROPRIETARY",
+      "idx": 7,
+      "confidence": 0.24180926382541656
+    },
+    "stage1_xgb": {
+      "label": "ChaCha20",
+      "idx": 3,
+      "confidence": 0.1664574146270752
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.20413333922624588
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.465067058801651
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.3849290907382965
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.42499807476997375
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.2459689825773239
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.989994466304779
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.6179817244410515
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": true
+    },
+    "final_decision": {
+      "label": "proprietary_crypto",
+      "reason": "ocsvm_outlier"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.525513768196106
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.987652063369751
+    },
+    "stage1_decision": {
+      "is_crypto": true,
+      "ensemble_conf": 0.7565829157829285
+    },
+    "stage2_ocsvm": {
+      "is_proprietary": true
+    },
+    "final_decision": {
+      "label": "proprietary_crypto",
+      "reason": "ocsvm_outlier"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "DES",
+      "idx": 4,
+      "confidence": 0.15135109424591064
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.6989378333091736
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.4251444637775421
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.6365916728973389
+    },
+    "stage1_xgb": {
+      "label": "RSA",
+      "idx": 8,
+      "confidence": 0.5515304207801819
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.5940610468387604
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.6398845911026001
+    },
+    "stage1_xgb": {
+      "label": "3DES",
+      "idx": 0,
+      "confidence": 0.17409199476242065
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.4069882929325104
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.3959448039531708
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.2166338860988617
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.30628934502601624
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.26588907837867737
+    },
+    "stage1_xgb": {
+      "label": "AES",
+      "idx": 1,
+      "confidence": 0.35425642132759094
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.31007274985313416
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  },
+  {
+    "sample_id": null,
+    "stage1_gnn": {
+      "label": "RSA",
+      "idx": 8,
+      "confidence": 0.11601193994283676
+    },
+    "stage1_xgb": {
+      "label": "ECC",
+      "idx": 5,
+      "confidence": 0.17913691699504852
+    },
+    "stage1_decision": {
+      "is_crypto": false,
+      "ensemble_conf": 0.14757442846894264
+    },
+    "final_decision": {
+      "label": "non-crypto",
+      "reason": "low_conf_stage1"
+    }
+  }
+]

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Algorithm Analysis</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        h2, h3 { border-bottom: 2px solid #eee; padding-bottom: 5px; }
+        #output { border: 1px solid #ccc; padding: 15px; margin-top: 20px; background-color: #f9f9f9; }
+        .success { color: green; font-weight: bold; }
+        .error { color: red; font-weight: bold; }
+        textarea { width: 100%; height: 250px; margin-bottom: 10px; padding: 10px; box-sizing: border-box; }
+        button { padding: 10px 15px; background-color: #007bff; color: white; border: none; cursor: pointer; }
+        .prediction-box { margin-bottom: 10px; padding: 8px; background-color: #e9ecef; border-radius: 4px; }
+        .consensus { background-color: #d4edda; color: #155724; border-color: #c3e6cb; padding: 15px; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <h1>Crypto Algorithm Analysis API Client</h1>
+    <p>Paste the pre-extracted feature JSON (containing graph, opcode_sequence_numeric, and xgboost_features) below.</p>
+
+    <textarea id="json-input" placeholder="Paste JSON features here..."></textarea>
+    <button onclick="analyzeData()">Run Analysis</button>
+
+    <div id="output">
+        <h3>Analysis Status:</h3>
+        <p id="status-message">Awaiting input...</p>
+        <div id="results-display"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
